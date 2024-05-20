@@ -1,0 +1,1 @@
+[`v0.0.1-pre`](https://github.com/Fun117/zshmgr/tree/v0.0.1-pre) 以上のバージョンから `Windows` でも `WSL` を使うことでこのパッケージマネージャーを使用できるようになりました。
